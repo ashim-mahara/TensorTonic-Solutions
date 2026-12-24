@@ -3,7 +3,7 @@ def gradient_descent_quadratic(a: float, b: float, c: float, x0: float, lr: floa
     Returns the final scalar x after the requested iterations.
     """
     # Write code here
-    for i in range(steps):
+    for _ in range(steps):
         f_x = a * x0 ** 2 + b * x0 + c
 
         grad = 2 * a * x0 + b
