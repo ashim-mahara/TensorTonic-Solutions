@@ -9,6 +9,7 @@ def matrix_transpose(A: list) -> np.ndarray:
     ret_val = ret_val.reshape(ret_val.shape[1], ret_val.shape[0])
     
     for i, j_matrix in enumerate(A):
-        for j, val in enumerate(j_matrix):
-            ret_val[j, i] = val
+        ret_val[:, i] = j_matrix
+        # for j, val in enumerate(j_matrix):
+            # ret_val[j, i] = val
     return ret_val
